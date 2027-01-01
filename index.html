@@ -16,7 +16,7 @@ input,select,textarea{width:100%;min-height:44px;padding:9px 12px;border:1px sol
 textarea{resize:vertical;line-height:1.65;display:block}
 :focus-visible{outline:3px solid var(--pop);outline-offset:1px}
 .main{background:var(--cover);color:#fff;font-weight:600}.soft{color:var(--soft)}.sm{font-size:14px}
-.c0{--c:light-dark(#2b9dff,#6cbcff)}.c1{--c:light-dark(#dc3545,#ff7484)}.c4{--c:light-dark(#9be015,#b9ee4d)}.c5{--c:light-dark(#f08a1c,#ffae52)}.c3{--c:#3c9a6b}
+.c0{--c:#45adff}.c1{--c:#ff6272}.c4{--c:#ffcb0f}.c5{--c:#ff9230}.c3{--c:#3c9a6b}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style></head><body>
 <style>
@@ -50,15 +50,15 @@ header{padding:10px 12px 8px}header h1{font-size:25px}#q{width:130px}header{gap:
 .num{display:flex;gap:5px;align-items:center;font-weight:600;font-size:15px}.num i{font-style:normal;font-size:13px;font-weight:400;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .num span{min-width:26px;height:26px;border-radius:13px;display:grid;place-items:center}.today .num span{background:var(--hot);color:var(--page)}
 .red{color:var(--hot)}.sat{color:var(--blue)}
-.ev{font-size:13px;line-height:20px;padding:0 6px;border-radius:4px;background:color-mix(in srgb,var(--c) 38%,var(--page));white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.ev.td::before{content:'';display:inline-block;width:9px;height:9px;border:1.5px solid var(--c);border-radius:2px;margin-right:4px}.ev.td{background:none;padding:0 2px}.ev.lg{background:none}.ev.lg span{color:var(--c);font-weight:700}.ev.ok{text-decoration:line-through;color:var(--soft)}.ev.ok::before{background:var(--c)}
+.ev{font-size:13px;line-height:20px;padding:0 6px;border-radius:4px;background:var(--c);color:#14231c;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ev.td::before{content:'';display:inline-block;width:9px;height:9px;border:1.5px solid color-mix(in srgb,var(--c) 78%,var(--ink));border-radius:2px;margin-right:4px}.ev.td{background:color-mix(in srgb,var(--c) 26%,var(--page));color:var(--ink);padding:0 4px}.ev.lg{background:none}.ev.lg span{color:var(--c);font-weight:700}.ev.ok{text-decoration:line-through;color:var(--soft)}.ev.ok::before{background:var(--c)}
 @media(max-width:760px){.day{min-height:58px;padding:3px;align-items:center}.num{flex-direction:column;gap:0}.num i{display:none}.day .ev{width:80%;height:5px;padding:0;font-size:0;line-height:0;background:var(--c)}.day .ev.ok{opacity:.35}.day .ev::before{display:none}.day .more{display:none}.cal>b{text-align:center;padding:4px 0}}
 .more{font-size:13px;color:var(--soft)}
 .sec{margin-top:20px}.sec h3{font-size:19px;margin-bottom:6px}.head{display:flex;align-items:center;justify-content:space-between;gap:8px}
 .row{display:flex;align-items:center;border-bottom:1px solid var(--line)}
 .row>.t{flex:1;text-align:left;border-radius:0;padding:8px 6px;display:flex;gap:9px;align-items:baseline}.dot{flex:none;width:10px;height:10px;border-radius:3px;background:var(--c)}.row time{color:var(--soft);font-variant-numeric:tabular-nums}
 .row.ok .t span{text-decoration:line-through;color:var(--soft)}
-.ck{flex:none;width:44px;padding:0;display:grid;place-items:center}.ck::before{content:'';width:22px;height:22px;border:2px solid var(--c,var(--soft));border-radius:6px}.ck[aria-pressed=true]::before{content:'✓';background:var(--c);color:#fff;font:700 15px/18px sans-serif;text-align:center}
+.ck{flex:none;width:44px;padding:0;display:grid;place-items:center}.ck::before{content:'';width:22px;height:22px;border:2px solid color-mix(in srgb,var(--c,var(--soft)) 78%,var(--ink));border-radius:6px}.ck[aria-pressed=true]::before{content:'✓';background:var(--c,var(--cover));color:#14231c;font:700 15px/18px sans-serif;text-align:center}
 .add{display:flex;gap:6px;margin-top:8px}.add button{flex:none}.none{color:var(--soft);margin:6px 0}
 label{display:block;font-weight:500}label>input,label>textarea,label>select{margin-top:4px;font-weight:400}
 .week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));border-top:2px solid var(--ink)}
