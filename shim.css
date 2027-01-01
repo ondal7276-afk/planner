@@ -4,3 +4,4 @@
 #gb label{display:block;text-align:left;font-weight:500}#gb .gv{display:flex;align-items:center;gap:8px;font-weight:400;margin:10px 0 14px}#gb .gv input{width:20px;min-height:20px;height:20px;margin:0}
 #gb[hidden]{display:none}#gb button{width:100%;background:var(--cover);color:#fff;font-weight:600;min-height:48px}#gb button:disabled{opacity:.5}#ge{color:var(--hot);min-height:24px;margin:10px 0 0}
 body{padding-top:env(safe-area-inset-top,0)}
+.ins{border-top:1px solid var(--line);padding-top:14px}.ins[hidden]{display:none}.ins button{width:100%;border:1.5px solid var(--cover);font-weight:600;min-height:48px}.inh{margin:10px 0 0;text-align:left;font-size:15px}
