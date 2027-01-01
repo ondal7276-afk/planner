@@ -10,16 +10,16 @@
   const how = () => /KAKAOTALK|NAVER|; wv\)|Instagram|FBAN/i.test(UA) ? '지금은 다른 앱 안에서 열려 있어서 설치할 수 없어요. 주소를 복사해서 ' + (ios ? 'Safari' : '크롬') + '에 붙여 넣고 다시 눌러 주세요.'
     : ios ? (/CriOS/.test(UA) ? '주소창 오른쪽의 공유 그림(네모에 위로 향한 화살표)을 누르고, 아래로 내려 ‘홈 화면에 추가’를 누르세요.' : '공유 버튼(네모에 위로 향한 화살표)을 누르고, 아래로 내려 ‘홈 화면에 추가’를 누르세요. 버튼이 안 보이면 점 세 개(…) 안에 있어요.')
     : /Android/.test(UA) ? '점 세 개(⋮)를 누르고 목록을 아래로 밀어 ‘홈 화면에 추가’나 ‘앱 설치’를 누르세요. 메뉴에 ‘Chrome에서 열기’가 있으면 그것을 먼저 누르고 다시 해 주세요.'
-    : '점 세 개(⋮) → ‘전송, 저장, 공유’ → ‘페이지를 앱으로 설치’를 누르세요. 이미 설치했다면 바탕화면의 플래너를 여세요.';
+    : '점 세 개(⋮) → ‘전송, 저장, 공유’ → ‘페이지를 앱으로 설치’를 누르세요. 이미 설치했다면 바탕화면의 똥머리 그림을 여세요.';
   const paint = () => document.querySelectorAll('.ins').forEach(b => b.hidden = app());
   addEventListener('beforeinstallprompt', e => { e.preventDefault(); ip = e; paint() });
-  addEventListener('appinstalled', () => { ip = null; document.querySelectorAll('.inh').forEach(p => p.textContent = '설치했어요. 홈 화면이나 앱 목록에서 플래너 그림을 눌러 여세요.') });
+  addEventListener('appinstalled', () => { ip = null; document.querySelectorAll('.inh').forEach(p => p.textContent = '설치했어요. 홈 화면이나 앱 목록에서 똥머리 그림을 눌러 여세요.') });
   document.addEventListener('click', async e => { const b = e.target.closest?.('.ins button'); if (!b) return; const h = b.parentNode.querySelector('.inh'); if (ip) { const p = ip; ip = null; p.prompt(); const c = await p.userChoice.catch(() => null); if (c?.outcome != 'accepted') h.textContent = how() } else h.textContent = how() });
   const INS = '<div class="ins"><button type="button">이 기기에 설치하기</button><p class="inh" role="status"></p></div>';
 
   // 로그인 화면
   const gate = document.createElement('div'); gate.id = 'gate';
-  gate.innerHTML = `<form id="gf"><img src="avatar.webp" alt="" width="90" height="119"><h1>2027 플래너</h1><p id="gs">여는 중이에요…</p><div id="gb" hidden><input type="text" name="username" autocomplete="username" value="${ID}" hidden><label for="gp">비밀번호</label><input id="gp" type="password" name="password" autocomplete="current-password" required><label class="gv"><input type="checkbox" id="gc">비밀번호 보기</label><button>들어가기</button></div><p id="ge" role="alert"></p>${INS}</form>`;
+  gate.innerHTML = `<form id="gf"><img src="avatar.webp" alt="" width="90" height="119"><h1>똥머리's 2027</h1><p id="gs">여는 중이에요…</p><div id="gb" hidden><input type="text" name="username" autocomplete="username" value="${ID}" hidden><label for="gp">비밀번호</label><input id="gp" type="password" name="password" autocomplete="current-password" required><label class="gv"><input type="checkbox" id="gc">비밀번호 보기</label><button>들어가기</button></div><p id="ge" role="alert"></p>${INS}</form>`;
   const ask = () => { $('gs').textContent = '처음 한 번만 적으면 돼요.'; $('gb').hidden = false; $('gp').focus() };
   document.addEventListener('DOMContentLoaded', () => {
     document.body.append(gate);
