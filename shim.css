@@ -5,3 +5,4 @@
 #gb[hidden]{display:none}#gb button{width:100%;background:var(--cover);color:#fff;font-weight:600;min-height:48px}#gb button:disabled{opacity:.5}#ge{color:var(--hot);min-height:24px;margin:10px 0 0}
 body{padding-top:env(safe-area-inset-top,0)}
 .ins{border-top:1px solid var(--line);padding-top:14px}.ins[hidden]{display:none}.ins button{width:100%;border:1.5px solid var(--cover);font-weight:600;min-height:48px}.inh{margin:10px 0 0;text-align:left;font-size:15px}
+#of{font-size:14px;font-weight:600;color:#ffd53d}#of:empty{display:none}
